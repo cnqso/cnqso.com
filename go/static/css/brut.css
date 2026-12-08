@@ -181,9 +181,9 @@ html[data-theme="liquid"] .cursor-liquid {
     z-index: -1;
 }
 
-/* ---- liquid: domain-warped noise shader behind difference-blended type ---- */
+/* ---- liquid: holographic foil shader behind difference-blended type ---- */
 html[data-theme="liquid"] {
-    --bg: #04140a;
+    --bg: #ae9ba6; /* the foil's average colour, shown until the shader's model loads */
     --row-bg: transparent;
     --row-fg: #ffffff;
     --active-bg: #0b0a08;
@@ -203,7 +203,7 @@ html[data-theme="liquid"] #liquid {
 }
 html[data-theme="liquid"] .row {
     font-weight: 900;
-    mix-blend-mode: difference; /* white type inverts the green liquid into magenta */
+    mix-blend-mode: difference; /* white type inverts the pastel foil into deep complementary colours */
 }
 html[data-theme="liquid"] .title,
 html[data-theme="liquid"] .row:hover {
